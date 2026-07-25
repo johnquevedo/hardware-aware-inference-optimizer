@@ -1,0 +1,6 @@
+fastapi>=0.115
+numpy>=2.0
+onnxruntime>=1.20
+torch>=2.7
+torchao>=0.17
+uvicorn>=0.32

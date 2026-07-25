@@ -1,0 +1,10 @@
+FROM nvcr.io/nvidia/tensorrt:26.06-py3
+
+WORKDIR /app
+COPY pyproject.toml README.md ./
+COPY src ./src
+COPY tests ./tests
+RUN python -m pip install --no-cache-dir -e ".[dev]" ray onnxruntime-gpu
+COPY . .
+
+CMD ["bash", "-lc", "pytest -q && hwopt real-benchmark --output benchmarks/real-gpu --data-root data/public --device cuda --samples 256 --warmup 10 --iterations 50"]

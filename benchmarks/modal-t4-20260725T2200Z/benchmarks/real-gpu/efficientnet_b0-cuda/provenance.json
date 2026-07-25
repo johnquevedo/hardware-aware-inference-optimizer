@@ -1,0 +1,30 @@
+{
+  "available_samples": 3929,
+  "class_to_imagenet_index": {
+    "n02086240": 155,
+    "n02087394": 159,
+    "n02088364": 162,
+    "n02089973": 167,
+    "n02093754": 182,
+    "n02096294": 193,
+    "n02099601": 207,
+    "n02105641": 229,
+    "n02111889": 258,
+    "n02115641": 273
+  },
+  "dataset": "imagewoof",
+  "dataset_archive": {
+    "bytes": 92612825,
+    "path": "/assets/imagewoof2-160.tgz",
+    "sha256": "b5ffa16037e07f60882434f55b7814a3d44483f2a484129f251604bc0d0f8172",
+    "worker_pid": 294
+  },
+  "dataset_url": "https://s3.amazonaws.com/fast-ai-imageclas/imagewoof2-160.tgz",
+  "evaluated_samples": 256,
+  "model": "efficientnet_b0",
+  "model_state_sha256": "9f96aca25a2dfd59c03d5ba7bc84ed599c2a319bc2a3d6d2031bd39d4beb0348",
+  "sampling_seed": 20260725,
+  "selected_sample_sha256": "eea1b1d0e694a3459c558a0aced1ed5cc00711ed28fc63fb92235a09bf5cdfce",
+  "split": "val",
+  "weights": "EfficientNet_B0_Weights.IMAGENET1K_V1"
+}

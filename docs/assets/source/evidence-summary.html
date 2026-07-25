@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #f3f7fb; font-family: Inter, ui-sans-serif, system-ui; color: #10243e; }
+  main { width: 1400px; height: 760px; padding: 58px 72px; background:
+    linear-gradient(135deg, rgba(30,107,255,.08), transparent 40%), #f3f7fb; }
+  h1 { font-size: 39px; margin: 0 0 8px; letter-spacing: -1px; }
+  .sub { color: #58708e; font-size: 18px; }
+  .panel { margin-top: 34px; background: #07111f; color: #d8e8fb; border-radius: 18px; padding: 30px 34px; box-shadow: 0 18px 50px #17325024; font: 19px/1.55 ui-monospace, SFMono-Regular, Menlo, monospace; }
+  .prompt { color: #5de0ff; }
+  .dim { color: #7890ad; }
+  .ok { color: #41e6a8; }
+  .warn { color: #ffcc66; }
+  .line { display: grid; grid-template-columns: 330px 1fr; border-bottom: 1px solid #1e344d; padding: 7px 0; }
+  .cards { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin-top: 24px; }
+  .card { background: white; border: 1px solid #d7e2ee; border-radius: 14px; padding: 19px; }
+  .n { font-size: 28px; font-weight: 770; color: #1459c7; }
+  .l { color: #667d98; margin-top: 3px; font-size: 14px; }
+  footer { margin-top: 18px; color: #6a8099; font-size: 13px; }
+</style>
+<main>
+  <h1>Evidence-first validation</h1>
+  <div class="sub">The recommendation is accompanied by raw measurements and claim-level limits.</div>
+  <div class="panel">
+    <div><span class="prompt">$</span> uv run hwopt combine-real --cpu-report … --gpu-report …</div>
+    <br>
+    <div class="line"><span class="dim">status</span><span class="ok">gpu_matrix_complete</span></div>
+    <div class="line"><span class="dim">execution paths</span><span>PyTorch CPU/CUDA · ONNX Runtime CPU/CUDA · TensorRT</span></div>
+    <div class="line"><span class="dim">trial outcomes</span><span class="ok">CPU 54/54 · corrected T4 60/60</span></div>
+    <div class="line"><span class="dim">quality metric</span><span>top-1 accuracy + macro-F1 against public labels</span></div>
+    <div class="line"><span class="dim">batch-one latency</span><span class="ok">79.616% median reduction</span></div>
+    <div class="line"><span class="dim">artifact size</span><span class="ok">20.987% median reduction</span></div>
+    <div class="line"><span class="dim">memory reduction</span><span class="warn">unsupported — no claim made</span></div>
+  </div>
+  <div class="cards">
+    <div class="card"><div class="n">3</div><div class="l">real pretrained models</div></div>
+    <div class="card"><div class="n">2</div><div class="l">physical hardware targets</div></div>
+    <div class="card"><div class="n">0.0 pp</div><div class="l">maximum selected quality loss</div></div>
+    <div class="card"><div class="n">$0.845</div><div class="l">verified metered GPU cost</div></div>
+  </div>
+  <footer>Raw samples · environments · dependency versions · SHA-256 checksums · warmups · confidence intervals · failures · termination proof</footer>
+</main>
+</html>

@@ -1,0 +1,31 @@
+{
+  "created_at": "2026-07-25T19:55:12.628533+00:00",
+  "environment": {
+    "cuda_available": false,
+    "cuda_build_version": null,
+    "cuda_devices": [],
+    "git_commit": null,
+    "logical_cpu_count": 10,
+    "machine": "arm64",
+    "onnx_version": "1.22.0",
+    "onnxruntime_providers": [
+      "CoreMLExecutionProvider",
+      "AzureExecutionProvider",
+      "CPUExecutionProvider"
+    ],
+    "onnxruntime_version": "1.28.0",
+    "platform": "macOS-26.4.1-arm64-arm-64bit",
+    "processor": "arm",
+    "ray_version": "2.56.1",
+    "torch_version": "2.13.0",
+    "trtexec_path": null
+  },
+  "request": {
+    "benchmark_iterations": 50,
+    "max_quality_loss_pct": 1.0,
+    "model_name": "mobilenet_v3_small",
+    "output_dir": "benchmarks/real-cpu/mobilenet_v3_small-cpu",
+    "use_ray": false,
+    "warmup_iterations": 10
+  }
+}

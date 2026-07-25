@@ -1,0 +1,16 @@
+{
+  "imagenette": {
+    "archive": "data/public/imagenette2-160.tgz",
+    "archive_bytes": 99003388,
+    "archive_sha256": "64d0c4859f35a461889e0147755a999a48b49bf38a7e0f9bd27003f10db02fe5",
+    "extracted_directory": "data/public/imagenette2-160",
+    "url": "https://s3.amazonaws.com/fast-ai-imageclas/imagenette2-160.tgz"
+  },
+  "imagewoof": {
+    "archive": "data/public/imagewoof2-160.tgz",
+    "archive_bytes": 92612825,
+    "archive_sha256": "b5ffa16037e07f60882434f55b7814a3d44483f2a484129f251604bc0d0f8172",
+    "extracted_directory": "data/public/imagewoof2-160",
+    "url": "https://s3.amazonaws.com/fast-ai-imageclas/imagewoof2-160.tgz"
+  }
+}

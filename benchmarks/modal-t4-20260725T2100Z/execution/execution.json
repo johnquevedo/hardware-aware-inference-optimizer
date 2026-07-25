@@ -1,0 +1,18 @@
+{
+  "benchmark_timeout_seconds": 6600,
+  "elapsed_seconds": 1079.7423600020002,
+  "finished_at": "2026-07-25T21:35:47.224939+00:00",
+  "function_timeout_seconds": 7200,
+  "modal_app_name": "hwopt-modal-t4-validation",
+  "modal_volume_name": "hwopt-modal-t4-artifacts",
+  "reason": null,
+  "resources": {
+    "cpu_cores": 4,
+    "gpu": "T4",
+    "gpu_count": 1,
+    "memory_mib": 16384
+  },
+  "run_id": "modal-t4-20260725T2100Z",
+  "started_at": "2026-07-25T21:17:47.482607+00:00",
+  "status": "success"
+}

@@ -1,0 +1,162 @@
+{
+  "benchmarks/real-gpu/efficientnet_b0-cuda/environment.json": {
+    "bytes": 1209,
+    "sha256": "495fb9843b17000dd809183bcca079c44f1ee4a8b2f486bc4dfd38598a9d7efe"
+  },
+  "benchmarks/real-gpu/efficientnet_b0-cuda/pareto.json": {
+    "bytes": 17843,
+    "sha256": "20b8086c7b910a988b7f26e6a3ec51f63137e1cf2bcfee8841a3d01a3faa15e1"
+  },
+  "benchmarks/real-gpu/efficientnet_b0-cuda/provenance.json": {
+    "bytes": 939,
+    "sha256": "ea139fe6b7c18d55f98df4c46afffb1a2430b20e7b508f5a7e34ecb63af2834a"
+  },
+  "benchmarks/real-gpu/efficientnet_b0-cuda/recommendation.json": {
+    "bytes": 5915,
+    "sha256": "73e8a5d6f57a692949bd0191e28e50371353b8b14e1740391c8dbe39a6cd9d34"
+  },
+  "benchmarks/real-gpu/efficientnet_b0-cuda/service/README.md": {
+    "bytes": 160,
+    "sha256": "ea09983efceb8177ca3b7461a90b1b976ef6059669fd2c5a51928da06f8cecb1"
+  },
+  "benchmarks/real-gpu/efficientnet_b0-cuda/service/app.py": {
+    "bytes": 1687,
+    "sha256": "f8346cde2827531520a2b5e164df039a43e2f3a17eb615556ab2512f4fa18b45"
+  },
+  "benchmarks/real-gpu/efficientnet_b0-cuda/service/manifest.json": {
+    "bytes": 6815,
+    "sha256": "e0b3a0dcba172aeeefdbc7a8a0ac2abdebef18eb7a268c7b6531ec5d6dc510ba"
+  },
+  "benchmarks/real-gpu/efficientnet_b0-cuda/service/model.engine": {
+    "bytes": 23270172,
+    "sha256": "7d84881873130554b928fec6097789de034bfbef2dc12aa05c2939b0fc910126"
+  },
+  "benchmarks/real-gpu/efficientnet_b0-cuda/service/model.onnx": {
+    "bytes": 21144204,
+    "sha256": "ece2a10c77bf1afcdfb698748061aa45174c375fc499b6cfc0e930cf90845ec5"
+  },
+  "benchmarks/real-gpu/efficientnet_b0-cuda/service/requirements.txt": {
+    "bytes": 83,
+    "sha256": "f9b86615f3be190e7707ae61abfdd82fd945b4928db32346470d7b5baedc1426"
+  },
+  "benchmarks/real-gpu/efficientnet_b0-cuda/trials.jsonl": {
+    "bytes": 79428,
+    "sha256": "8d3c074fc22dd528df6bfe8edd062057de05a26719207f56a40ea3283224f4d8"
+  },
+  "benchmarks/real-gpu/mobilenet_v3_small-cuda/environment.json": {
+    "bytes": 1215,
+    "sha256": "7e2dea13b6f519abbe2050ab8290b608b95b5897cbee934f4ec7361036be072d"
+  },
+  "benchmarks/real-gpu/mobilenet_v3_small-cuda/pareto.json": {
+    "bytes": 17932,
+    "sha256": "a6b5828c362dff80fecb4b5992047db951c76f0dff720659ab56c164a2f8b035"
+  },
+  "benchmarks/real-gpu/mobilenet_v3_small-cuda/provenance.json": {
+    "bytes": 946,
+    "sha256": "0682be334b258be34aaa37d060ed4cc8a653d9d0f4c981960943a54a48effdf1"
+  },
+  "benchmarks/real-gpu/mobilenet_v3_small-cuda/recommendation.json": {
+    "bytes": 6013,
+    "sha256": "a57a243b7acc4f5fd3d47f638184cdeb718fb686bf9a143f27479bd954862dac"
+  },
+  "benchmarks/real-gpu/mobilenet_v3_small-cuda/service/README.md": {
+    "bytes": 160,
+    "sha256": "ea09983efceb8177ca3b7461a90b1b976ef6059669fd2c5a51928da06f8cecb1"
+  },
+  "benchmarks/real-gpu/mobilenet_v3_small-cuda/service/app.py": {
+    "bytes": 1687,
+    "sha256": "f8346cde2827531520a2b5e164df039a43e2f3a17eb615556ab2512f4fa18b45"
+  },
+  "benchmarks/real-gpu/mobilenet_v3_small-cuda/service/manifest.json": {
+    "bytes": 6934,
+    "sha256": "f0bbf7ed4937f7b19e4d8e3d58767ec8313ebd7add944042451d0b1460ab6984"
+  },
+  "benchmarks/real-gpu/mobilenet_v3_small-cuda/service/model.engine": {
+    "bytes": 11175396,
+    "sha256": "d39b4527420e785e114e40eb450729fb26c2783c004475cd4fe86417bb12988b"
+  },
+  "benchmarks/real-gpu/mobilenet_v3_small-cuda/service/model.onnx": {
+    "bytes": 10181054,
+    "sha256": "3b4c4ca03c8dd9910303042723554a76281fc548c19d5c48e560f8a3b6bf80b5"
+  },
+  "benchmarks/real-gpu/mobilenet_v3_small-cuda/service/requirements.txt": {
+    "bytes": 83,
+    "sha256": "f9b86615f3be190e7707ae61abfdd82fd945b4928db32346470d7b5baedc1426"
+  },
+  "benchmarks/real-gpu/mobilenet_v3_small-cuda/trials.jsonl": {
+    "bytes": 79620,
+    "sha256": "2a84066d3cfa94900ac2e88fbed9ad8abcc7b275bec8afdb5b9ee6f841cd785d"
+  },
+  "benchmarks/real-gpu/resnet18-cuda/environment.json": {
+    "bytes": 1195,
+    "sha256": "5f1058cbec0c3016ed459882b8042b95024524f0d8335056d8f25ba883355a49"
+  },
+  "benchmarks/real-gpu/resnet18-cuda/pareto.json": {
+    "bytes": 33141,
+    "sha256": "c2a6436a5b3afbe3727ba589449cc516b967af5ab3fe34448dbbc36fef43cd70"
+  },
+  "benchmarks/real-gpu/resnet18-cuda/provenance.json": {
+    "bytes": 926,
+    "sha256": "7a9770d65b33c17b844eef2c65322334abf38b94f44440abe13d9665e9b72b18"
+  },
+  "benchmarks/real-gpu/resnet18-cuda/recommendation.json": {
+    "bytes": 4671,
+    "sha256": "2b215a19ce47873f54e0dfefd014bb9fe4b5a6535ec3b595de98c937efe976de"
+  },
+  "benchmarks/real-gpu/resnet18-cuda/service/README.md": {
+    "bytes": 160,
+    "sha256": "ea09983efceb8177ca3b7461a90b1b976ef6059669fd2c5a51928da06f8cecb1"
+  },
+  "benchmarks/real-gpu/resnet18-cuda/service/app.py": {
+    "bytes": 1687,
+    "sha256": "f8346cde2827531520a2b5e164df039a43e2f3a17eb615556ab2512f4fa18b45"
+  },
+  "benchmarks/real-gpu/resnet18-cuda/service/manifest.json": {
+    "bytes": 5560,
+    "sha256": "d36306cccd894818cf499d0e58ee62366b7d71efb406651f6a6ea8b4b676f635"
+  },
+  "benchmarks/real-gpu/resnet18-cuda/service/model.pt": {
+    "bytes": 23518973,
+    "sha256": "2f043ba14deb36baf7f3711c23ceb85e8d290a3a7ae465c63731232a305881cf"
+  },
+  "benchmarks/real-gpu/resnet18-cuda/service/requirements.txt": {
+    "bytes": 83,
+    "sha256": "f9b86615f3be190e7707ae61abfdd82fd945b4928db32346470d7b5baedc1426"
+  },
+  "benchmarks/real-gpu/resnet18-cuda/trials.jsonl": {
+    "bytes": 79317,
+    "sha256": "e559ea7fbf8ed5dba0bc4902c1594f24685cd7c012dc5a805b3feddf2836c09e"
+  },
+  "benchmarks/real-gpu/summary-cuda.json": {
+    "bytes": 60704,
+    "sha256": "a9a91c511a6176caeafb039695ab926bfa528876f5c87cdbb52bb2eb97bcf529"
+  },
+  "execution/benchmark.log": {
+    "bytes": 75805,
+    "sha256": "ae965ba4a473899a1afe057caefa229b47f8b0156422526fc0d8cb87125f7732"
+  },
+  "execution/execution.json": {
+    "bytes": 505,
+    "sha256": "cb732ed154eec41eaf4e13bd845e85f6399a032722d6cff908b5047c0c8f12b6"
+  },
+  "execution/nvidia-smi.txt": {
+    "bytes": 1689,
+    "sha256": "024d2268fb60ebbaf5f0d5e883cc58db75c1cb7859f272f4f17d84bcce52153c"
+  },
+  "execution/pip-freeze.txt": {
+    "bytes": 6965,
+    "sha256": "183ff2d08b29c3f4df81bb9b1acac7d256abf087c80ef4893731c027523062a9"
+  },
+  "execution/trtexec-version.txt": {
+    "bytes": 26758,
+    "sha256": "6b9ceea80ae7dd2e13d11fee14a5b901e83712ec7a45a7008feec47b0aeb0cce"
+  },
+  "invocation-started.json": {
+    "bytes": 179,
+    "sha256": "4166574d1338d2afbe4fa334e9ea55526b72bf55ceb6b792ec17ae8c108edcb2"
+  },
+  "ray-evidence.json": {
+    "bytes": 456,
+    "sha256": "43dd5ec14fcf6646afc626b55e43fdafed4afb7cdd3c50d6bece1586aed8f4ef"
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "audit_timestamp": "2026-07-25",
+  "hard_total_cap_usd": 5.0,
+  "gpu_compute_executed": true,
+  "metered_cost_before_credits_usd": 0.84501807,
+  "cap_remaining_usd": 4.15498193,
+  "billing_note": "Modal billing reports are before Starter credits; invoice charge may be lower.",
+  "google_cloud": {
+    "project_id": "hwopt-gpu-jq-2026",
+    "billing_verified": true,
+    "compute_engine_api_verified": true,
+    "gpu_quota": {
+      "metric": "GPUS_ALL_REGIONS",
+      "limit": 0.0,
+      "usage": 0.0
+    },
+    "provisioning_attempted": false,
+    "instance_created": false,
+    "cost_usd": 0.0
+  },
+  "modal": {
+    "workspace": "johnquevedo",
+    "gpu": "NVIDIA Tesla T4",
+    "function_timeout_seconds": 7200,
+    "benchmark_timeout_seconds": 6600,
+    "max_containers": 1,
+    "resources": {
+      "cpu_cores": 4,
+      "memory_mib": 16384,
+      "gpu_count": 1
+    },
+    "pricing_accessed": "2026-07-25",
+    "pricing_source": "https://modal.com/pricing",
+    "t4_usd_per_second": 0.000164,
+    "two_hour_gpu_worst_case_usd": 1.1808,
+    "two_hour_total_resource_worst_case_usd": 3.08448,
+    "runs": [
+      {
+        "app_id": "ap-1fNao5kxIFFGNwdF3pCSYt",
+        "run_id": "modal-t4-20260725T2100Z",
+        "purpose": "development validation; retained but ineligible for final metrics",
+        "elapsed_seconds": 1079.7423600020002,
+        "archive_sha256": "8d41b980a81ac8922941fe87f570accc40f53950b2a7e5b5dabe073b0a5414b4",
+        "metered_cost_before_credits_usd": {
+          "cpu": 0.06327556,
+          "memory": 0.03942477,
+          "t4": 0.18060555,
+          "total": 0.28330588
+        },
+        "stopped_at": "2026-07-25 17:36:03-04:00",
+        "termination_state": "stopped",
+        "tasks": 0
+      },
+      {
+        "app_id": "ap-LUcMam9CY0uwKavis0hSDx",
+        "run_id": "modal-t4-20260725T2200Z",
+        "purpose": "corrected final GPU evidence",
+        "elapsed_seconds": 2204.3396908970003,
+        "archive_sha256": "db58f9a8689d0b45d598d90a15f00508b914933ef25fce3cff7c513070f95740",
+        "metered_cost_before_credits_usd": {
+          "cpu": 0.1173212,
+          "memory": 0.07924482,
+          "t4": 0.36514617,
+          "total": 0.56171219
+        },
+        "stopped_at": "2026-07-25 18:17:15-04:00",
+        "termination_state": "stopped",
+        "tasks": 0
+      }
+    ],
+    "post_run_running_containers": 0,
+    "post_run_volumes": 0,
+    "temporary_volume": "hwopt-modal-t4-artifacts",
+    "temporary_volume_state": "deleted_after_verified_artifact_retrieval"
+  },
+  "termination_proof": "Both Modal apps report stopped with tasks=0; modal container list and modal volume list both returned empty after checksum-verified artifact retrieval."
+}

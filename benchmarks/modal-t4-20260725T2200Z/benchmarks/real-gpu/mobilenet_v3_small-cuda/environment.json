@@ -1,0 +1,40 @@
+{
+  "created_at": "2026-07-25T21:45:44.228293+00:00",
+  "environment": {
+    "cuda_available": true,
+    "cuda_build_version": "13.3",
+    "cuda_devices": [
+      {
+        "compute_capability": "7.5",
+        "index": 0,
+        "name": "Tesla T4",
+        "total_memory_bytes": 15637086208
+      }
+    ],
+    "git_commit": null,
+    "logical_cpu_count": 14,
+    "machine": "x86_64",
+    "nvidia_smi": "Tesla T4, GPU-9f920582-4160-8dfb-965f-fa2eb9473ada, 580.95.05, 15360 MiB, 7.5",
+    "onnx_version": "1.21.0",
+    "onnxruntime_providers": [
+      "TensorrtExecutionProvider",
+      "CUDAExecutionProvider",
+      "CPUExecutionProvider"
+    ],
+    "onnxruntime_version": "1.26.0",
+    "platform": "Linux-4.19.0-gvisor-x86_64-with-glibc2.39",
+    "processor": "x86_64",
+    "ray_version": "2.56.1",
+    "tensorrt_version": "11.0.0.114",
+    "torch_version": "2.13.0a0+8145d630e8.nv26.06",
+    "trtexec_path": "/usr/local/bin/trtexec"
+  },
+  "request": {
+    "benchmark_iterations": 50,
+    "max_quality_loss_pct": 1.0,
+    "model_name": "mobilenet_v3_small",
+    "output_dir": "/results/modal-t4-20260725T2200Z/benchmarks/real-gpu/mobilenet_v3_small-cuda",
+    "use_ray": false,
+    "warmup_iterations": 10
+  }
+}

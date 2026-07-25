@@ -1,0 +1,51 @@
+# Python and build products
+.venv/
+.uv-cache/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.coverage*
+htmlcov/
+dist/
+build/
+*.egg-info/
+
+# Local credentials and machine-specific configuration
+.env
+.env.*
+!.env.example
+.modal.toml
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Downloaded datasets
+data/public/imagenette2-160/
+data/public/imagewoof2-160/
+data/public/*.tgz
+
+# Generated model artifacts and accelerator-specific engines
+*.onnx
+*.engine
+*.plan
+*.pt
+*.pth
+*.safetensors
+*.ckpt
+
+# Generated benchmark payloads. Raw JSON/JSONL evidence remains tracked.
+benchmarks/**/*.tar.gz
+benchmarks/*.tar.gz
+benchmarks/**/trials/
+
+# Local development-only benchmark runs
+benchmarks/local/
+benchmarks/smoke/
+benchmarks/real-smoke/
+
+# OS/editor files
+.DS_Store
+.idea/
+.vscode/

@@ -1,0 +1,30 @@
+{
+  "available_samples": 3925,
+  "class_to_imagenet_index": {
+    "n01440764": 0,
+    "n02102040": 217,
+    "n02979186": 482,
+    "n03000684": 491,
+    "n03028079": 497,
+    "n03394916": 566,
+    "n03417042": 569,
+    "n03425413": 571,
+    "n03445777": 574,
+    "n03888257": 701
+  },
+  "dataset": "imagenette",
+  "dataset_archive": {
+    "bytes": 99003388,
+    "path": "/assets/imagenette2-160.tgz",
+    "sha256": "64d0c4859f35a461889e0147755a999a48b49bf38a7e0f9bd27003f10db02fe5",
+    "worker_pid": 327
+  },
+  "dataset_url": "https://s3.amazonaws.com/fast-ai-imageclas/imagenette2-160.tgz",
+  "evaluated_samples": 256,
+  "model": "mobilenet_v3_small",
+  "model_state_sha256": "3adfbce13df024027cd59bfe2370aed39563091eec20fc14cdf58f4c48bc08ca",
+  "sampling_seed": 20260725,
+  "selected_sample_sha256": "0e352055300eccedac2023160a98faf3689e086be040a4b8c6b273bdfc40de01",
+  "split": "val",
+  "weights": "MobileNet_V3_Small_Weights.IMAGENET1K_V1"
+}
